@@ -1,0 +1,25 @@
+# OpenClaw-Lite 依賴
+# 輕量化 AI Agent 框架
+
+# 核心依賴
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# 瀏覽器自動化
+playwright>=1.40.0
+nest-asyncio>=1.5.0
+
+# LLM 支持（可選）
+# openai>=1.0.0    # OpenAI API
+# anthropic>=0.18.0 # Anthropic API
+# llama-cpp-python>=0.2.0  # 本地模型
+
+# 數據處理
+# pandas>=2.0.0    # 數據分析
+# numpy>=1.24.0    # 數值計算
+
+# 開發工具
+# black>=23.0.0    # 格式化
+# mypy>=1.0.0      # 類型檢查
+# pytest>=7.0.0    # 測試
